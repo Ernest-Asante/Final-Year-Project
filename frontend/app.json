@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "TrustLens",
+    "slug": "trustlens-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TrustLens needs photo access so users can attach screenshot evidence to complaints."
+        }
+      ],
+      "expo-font"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

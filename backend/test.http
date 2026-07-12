@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:3000
+
+###
+# Health Check
+GET {{baseUrl}}/health
+Content-Type: application/json
+
+###
+
+# Send OTP
+POST {{baseUrl}}/auth/send-otp
+Content-Type: application/json
+
+{
+    "phone": "233553266543"
+}
+
+###
+
+# Verify OTP
+# Replace 123456 with the OTP you received
+POST {{baseUrl}}/auth/verify-otp
+Content-Type: application/json
+
+{
+    "phone": "233553266543",
+    "otp": "699231"
+}
