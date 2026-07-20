@@ -4,7 +4,7 @@ const axios = require('axios');
 const router = express.Router();
 
 const SCHOOL_NAME = 'TrustLens';
-const ARKESEL_API_KEY = 'TndkTnRCeHdLUHFXVkJDcGdST3E';
+const ARKESEL_API_KEY = '';
 
 function normalizePhone(value) {
   return String(value ?? '').replace(/\D/g, '');
